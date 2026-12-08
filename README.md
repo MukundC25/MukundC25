@@ -22,7 +22,8 @@
 </div>
 
 **Capillary Technologies** — Software Engineer Intern *(Sept 2026 – Present)*
-> Developing a standalone Django plugin for native team and shift management at FOSSASIA. Engineered seamless platform integration using Django Signals and custom Middleware. Designed a scalable, multi-tenant data architecture with PostgreSQL and Django ORM.
+> Developing QA Metrics for engineering platform: test dashboards, Cl result tracking, and test-plan versioning with PM/SA approvals (TypeScript, React, Node, MySQL, AWS EKS). Developing an Al test-script generator: headless Claude Code agents in Docker write and run Playwright tests from approved QA plans, then open GitHub PRs. Built QA skills and workflows for Software Factory, Al delivery agent, across TrueFoundry, web and desktop; debugged a production Bedrock outage via Grafana/Loki.
+
 
 **Google Summer of Code 2026** — Software Developer Contributor *(May 2026 – Nov 2026)*
 > Developing a standalone Django plugin for native team and shift management at FOSSASIA. Engineered seamless platform integration using Django Signals and custom Middleware. Designed a scalable, multi-tenant data architecture with PostgreSQL and Django ORM.
