@@ -21,7 +21,10 @@
 
 </div>
 
-**Google Summer of Code 2026** — Software Developer Contributor *(May 2026 – Present)*
+**Capillary Technologies** — Software Engineer Intern *(Sept 2026 – Present)*
+> Developing a standalone Django plugin for native team and shift management at FOSSASIA. Engineered seamless platform integration using Django Signals and custom Middleware. Designed a scalable, multi-tenant data architecture with PostgreSQL and Django ORM.
+
+**Google Summer of Code 2026** — Software Developer Contributor *(May 2026 – Nov 2026)*
 > Developing a standalone Django plugin for native team and shift management at FOSSASIA. Engineered seamless platform integration using Django Signals and custom Middleware. Designed a scalable, multi-tenant data architecture with PostgreSQL and Django ORM.
 
 **SortUs** — Software Engineering Intern, AI/ML *(June 2025 – Aug 2025)*
